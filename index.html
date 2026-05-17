@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>לוח שנה</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="calendar-app">
+      <header class="app-header">
+        <nav class="nav-controls">
+          <button id="prevBtn" title="הקודם">&larr;</button>
+          <button id="todayBtn">היום</button>
+          <button id="nextBtn" title="הבא">&rarr;</button>
+        </nav>
+        
+        <h2 id="monthYearDisplay"></h2>
+        
+        <div class="view-controls">
+          <button id="calTypeBtn">לוח עברי</button>
+          <button id="toggleViewBtn">תצוגה שבועית</button>
+          <button id="exportIcalBtn">ייצא iCal</button>
+        </div>
+      </header>
+
+      <section class="calendar-body">
+        <div class="weekdays">
+          <div>ראשון</div><div>שני</div><div>שלישי</div><div>רביעי</div><div>חמישי</div><div>שישי</div><div>שבת</div>
+        </div>
+        <div class="days-grid" id="daysGrid"></div>
+      </section>
+    </main>
+
+    <div id="modalOverlay" class="modal-overlay">
+      <div class="modal-content">
+        <p id="modalMsg"></p>
+        <input type="text" id="modalInput" style="display:none" />
+        <div class="modal-actions">
+          <button id="modalCancel">Cancel</button>
+          <button id="modalConfirm">OK</button>
+        </div>
+      </div>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
